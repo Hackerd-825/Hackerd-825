@@ -12,7 +12,7 @@
 
 <!-- 📦 Repo Explorer -->
 <div align="center">
-  <img src="https://github-profile-repo.vercel.app/?username=Hackerd-825"/>
+  <img src="https://github-profile-repo.vercel.app/?username=Hackerd-825&theme=aura"/>
 </div>
 
 ---
