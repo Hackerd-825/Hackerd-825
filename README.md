@@ -97,7 +97,7 @@ La grande majorité des projets présents ici sont développés avec l'aide de l
 [ Vérification & Lecture ]
    │
    ▼
-[ Tests & Debugging ] ◄───┐
-   │                       │ (si bug ou ajustement)
-   ▼                       │
+[ Tests & Debugging ]   ◄───┐
+   │                        │ (si bug ou ajustement)
+   ▼                        │
 [ Résultat & Évolution ] ──┘
